@@ -1,0 +1,251 @@
+Exact Proteus Component Names and Part Numbers
+===============================================
+
+Use these exact component names when searching in Proteus library:
+
+MICROCONTROLLER
+---------------
+PIC16F877A
+- Category: Microprocessor ICs
+- Manufacturer: Microchip
+- Package: DIP40
+
+DISPLAY
+-------
+LM016L
+- Alternative names: LCD 16x2, LCD16X2, LM016
+- Category: Display & Optoelectronics
+- Type: Alphanumeric LCD
+- Configuration: 16 characters x 2 lines
+
+KEYPAD
+------
+KEYPAD 4X4
+- Alternative: KEYPAD_4X4, BUTTON (create custom 4x4 matrix)
+- Category: Switches & Relays
+- Type: Matrix keypad
+- Configuration: 4 rows x 4 columns
+
+RELAY
+-----
+RELAY-SPDT
+- Alternative: RELAY SPDT, RELAY-1
+- Category: Switches & Relays
+- Type: Single Pole Double Throw
+- Coil Voltage: 5V
+
+TRANSISTORS
+-----------
+2N2222
+- Alternative: BC547, 2N3904
+- Category: Transistors
+- Type: NPN Bipolar Junction Transistor
+- Package: TO-92
+
+DIODES
+------
+1N4007
+- Category: Diodes
+- Type: General Purpose Rectifier Diode
+- Voltage: 1000V, Current: 1A
+
+BUZZER
+------
+BUZZER
+- Alternative: SPEAKER, SOUNDER
+- Category: Miscellaneous
+- Type: Active Piezo Buzzer
+- Voltage: 5V
+
+LED
+---
+LED-RED
+LED-GREEN
+- Alternative: LED, LED-BICOLOR
+- Category: Display & Optoelectronics
+- Type: Light Emitting Diode
+- Colors: Red (failure), Green (success)
+
+RESISTORS
+---------
+RES
+- Values needed:
+  - 10K (10KΩ) - for MCLR pull-up
+  - 1K (1KΩ) - for transistor base
+  - 330R (330Ω) - for LED current limiting (x2)
+- Category: Resistors
+- Type: Generic resistor
+- Power: 0.25W
+
+CAPACITORS
+----------
+CAP
+- Values needed:
+  - 22pF - Crystal load capacitors (x2)
+  - 100nF (0.1µF) - Power supply decoupling
+- Category: Capacitors
+- Type: Ceramic capacitor
+
+CRYSTAL
+-------
+CRYSTAL
+- Frequency: 20MHz
+- Category: Oscillators
+- Type: Crystal Oscillator
+- Load Capacitance: 20pF (use 22pF external caps)
+
+VIRTUAL TERMINAL
+----------------
+COMPIM
+- Category: Virtual Instruments
+- Type: COM Port Interface
+- Used for: UART serial communication monitoring
+- Configuration: 9600 baud, 8N1
+
+POWER SUPPLY
+------------
+POWER
+- Symbol: +5V, VCC
+- Category: Power & Ground
+- Voltage: +5V DC
+
+GROUND
+------
+GROUND
+- Symbol: GND, 0V
+- Category: Power & Ground
+- Type: Common ground reference
+
+ADDITIONAL COMPONENTS (Optional)
+---------------------------------
+
+VOLTAGE REGULATOR (for real hardware)
+7805
+- Input: 7-35V DC
+- Output: 5V DC regulated
+- Current: Up to 1A
+
+POTENTIOMETER (for LCD contrast adjustment)
+POT-HG
+- Value: 10KΩ
+- Type: Variable resistor
+- Used for: LCD contrast control (pin 3)
+
+OSCILLOSCOPE (for debugging)
+OSCILLOSCOPE
+- Category: Virtual Instruments
+- Used for: Signal analysis
+
+LOGIC ANALYZER (for debugging)
+LOGIC ANALYZER
+- Category: Virtual Instruments
+- Used for: Digital signal monitoring
+
+ALTERNATE COMPONENT NAMES BY PROTEUS VERSION
+============================================
+
+Proteus 7.x
+-----------
+- LCD: LCD16X2 or LM016L
+- Keypad: BUTTON (use 16 buttons in 4x4 matrix)
+- Virtual Terminal: VIRTUAL TERMINAL
+
+Proteus 8.x
+-----------
+- LCD: LM016L
+- Keypad: KEYPAD 4X4
+- Virtual Terminal: COMPIM
+
+Proteus 8.9+
+------------
+- All components same as Proteus 8.x
+- Enhanced simulation features
+- Better UART debugging
+
+COMPONENT SEARCH TIPS
+======================
+
+1. If component not found with exact name, try:
+   - Removing numbers: "PIC16F877A" → "PIC16F877"
+   - Removing hyphens: "RELAY-SPDT" → "RELAY SPDT"
+   - Using generic names: "KEYPAD 4X4" → "BUTTON"
+
+2. Use Proteus Library Manager:
+   - Library → Pick from Libraries
+   - Search by category first
+   - Then search by part name
+
+3. Check manufacturer libraries:
+   - Microchip.LIB for PICs
+   - DISPLAY.LIB for LCDs
+   - ACTIVE.LIB for transistors
+
+4. For missing components:
+   - Download from Proteus website
+   - Import from .LIB files
+   - Create custom components
+
+COMPONENT SUBSTITUTIONS
+=======================
+
+If exact component not available:
+
+PIC16F877A → PIC16F877 (same device, older naming)
+2N2222 → BC547, BC548, 2N3904 (any NPN transistor)
+LM016L → HD44780-based 16x2 LCD, LCD16X2
+RELAY-SPDT → Any 5V relay module
+KEYPAD 4X4 → 16 push buttons in matrix
+COMPIM → VIRTUAL TERMINAL, SERIAL PORT
+
+LIBRARY FILES
+=============
+
+Standard Proteus libraries containing these components:
+- ACTIVE.LIB - Active components (transistors, relays)
+- DEVICE.LIB - Generic devices
+- DISPLAY.LIB - Display components (LCD)
+- MICROCHIP.LIB - PIC microcontrollers
+- MISCELLANEOUS.LIB - Buzzers, switches
+- OPAMP.LIB - Operational amplifiers (if needed)
+- TRANSISTOR.LIB - Discrete transistors
+
+QUICK REFERENCE CHECKLIST
+==========================
+
+[ ] PIC16F877A (microcontroller)
+[ ] LM016L (16x2 LCD)
+[ ] KEYPAD 4X4 (matrix keypad)
+[ ] RELAY-SPDT (gate control)
+[ ] 2N2222 (transistor driver)
+[ ] 1N4007 (flyback diode)
+[ ] BUZZER (audio alert)
+[ ] LED-RED (failure indicator)
+[ ] LED-GREEN (success indicator)
+[ ] RES x4 (10K, 1K, 330Ω, 330Ω)
+[ ] CAP x3 (22pF, 22pF, 100nF)
+[ ] CRYSTAL 20MHz
+[ ] COMPIM (virtual terminal)
+[ ] POWER (+5V)
+[ ] GROUND (GND)
+
+SIMULATION SETUP
+================
+
+After placing all components:
+
+1. Load compiled HEX file into PIC16F877A
+2. Set PIC clock frequency to 20MHz
+3. Configure COMPIM: 9600 baud, 8N1
+4. Connect all power (+5V) and ground (GND)
+5. Verify all pin connections
+6. Start simulation (F12)
+
+NOTES
+=====
+
+- Component case sensitivity varies by Proteus version
+- Some components may be in different libraries
+- Use "Pick from Libraries" for comprehensive search
+- Check component properties after placement
+- Set correct values for resistors and capacitors
+- Verify pin numbering matches datasheet

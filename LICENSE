@@ -1,0 +1,51 @@
+MIT License
+
+Copyright (c) 2025 Apartment Gate & Visit Logger Contributors
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
+
+---
+
+DISCLAIMER:
+
+This software is provided for educational and development purposes. When 
+implementing this system in a real-world security application:
+
+1. SAFETY: Ensure proper electrical safety standards are followed. High voltage
+   AC connections should only be made by qualified electricians.
+
+2. SECURITY: This is a basic access control system. For critical security 
+   applications, additional measures such as encryption, tamper detection, and
+   backup authentication methods should be implemented.
+
+3. LIABILITY: The authors and contributors assume no liability for any damages,
+   losses, or security breaches resulting from the use of this software in
+   production environments.
+
+4. TESTING: Thoroughly test the system in your specific environment before
+   deployment. Security systems should have redundancy and fail-safe mechanisms.
+
+5. COMPLIANCE: Ensure compliance with local building codes, safety regulations,
+   and data protection laws when deploying access control systems.
+
+6. GATE SAFETY: Implement appropriate safety features for automated gates,
+   including obstacle detection, emergency stop, and manual override.
+
+By using this software, you acknowledge these limitations and agree to use it
+responsibly and at your own risk.
